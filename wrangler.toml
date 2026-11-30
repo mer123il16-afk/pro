@@ -1,0 +1,10 @@
+name = "bots-center"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "da2566c00f954378b4122f2bb2f41e0c"
+
+[ai]
+binding = "AI"
