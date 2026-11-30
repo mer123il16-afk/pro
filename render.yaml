@@ -1,5 +1,0 @@
-services:
-  - type: web
-    name: bots-center
-    runtime: docker
-    plan: free
