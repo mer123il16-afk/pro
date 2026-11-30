@@ -1,0 +1,13 @@
+name = "bots-center"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GOOGLE_CLIENT_ID = "913335846090-l92c64734a9nap4o6bdboich7710o0rb.apps.googleusercontent.com"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "da2566c00f954378b4122f2bb2f41e0c"
+
+[ai]
+binding = "AI"
